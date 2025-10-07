@@ -13,7 +13,6 @@ const HeroSection = () => {
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">
               Hi! I'm{" "}
             </span>
-            <br />
             <TypeAnimation
               sequence={[
                 // Same substring at the start will only be typed out once, initially
